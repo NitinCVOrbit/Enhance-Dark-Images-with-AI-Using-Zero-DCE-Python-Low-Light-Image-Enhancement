@@ -37,19 +37,19 @@ Here are three examples demonstrating how Zero-DCE enhances dark photographs usi
 
 | Original Image | Enhanced Image |
 |---|---|
-| ![Original Image 2](input/02.jpg) | ![Enhanced Image 2](output/enhanced_image_02.jpg)) |
+| ![Original Image 2](input/02.jpg) | ![Enhanced Image 2](output/enhanced_image_02.jpg) |
 
 ### Example 3
 
 | Original Image | Enhanced Image |
 |---|---|
-| ![Original Image 3](input/03.jpg) | ![Enhanced Image 3](output/enhanced_image_03.jpg)) |
+| ![Original Image 3](input/03.jpg) | ![Enhanced Image 3](output/enhanced_image_03.jpg) |
 
 ### Example 4
 
 | Original Image | Enhanced Image |
 |---|---|
-| ![Original Image 4](input/04.jpg) | ![Enhanced Image 4](output/enhanced_image_04.jpg)) |
+| ![Original Image 4](input/04.jpg) | ![Enhanced Image 4](output/enhanced_image_04.jpg) |
 
 ## 🧠 How Does Zero-DCE Work?
 
